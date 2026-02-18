@@ -5,7 +5,7 @@ const App = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/info')
+    fetch('/api/info')
       .then(res => res.json())
       .then(data => {
         setSysInfo(data);
@@ -58,5 +58,6 @@ const styles = {
   textGreen: { color: '#1e8e3e', fontWeight: 'bold' },
   footer: { marginTop: '20px', fontSize: '12px', color: '#777' }
 };
+
 
 export default App;
