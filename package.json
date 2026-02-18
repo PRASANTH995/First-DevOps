@@ -1,0 +1,17 @@
+{
+  "name": "devops-cicd-demo",
+  "version": "1.0.0",
+  "description": "A demo for CI/CD pipeline using Node.js and React",
+  "main": "node.js",
+  "scripts": {
+    "start": "node node.js",
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
